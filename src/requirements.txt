@@ -1,0 +1,4 @@
+# runtime pins for black-desert-software-2026 (gsfu-919cee)
+click>=8,<9
+rich
+# c42n-0537
