@@ -1,0 +1,6 @@
+# gsfu-919cee
+obj/
+.DS_Store
+.venv/
+*.egg-info/
+# uzye-b202
