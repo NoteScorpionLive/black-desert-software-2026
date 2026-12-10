@@ -1,0 +1,16 @@
+{
+  "build": "gsfu-919cee",
+  "stack": [
+    "csharp",
+    "python",
+    "bash",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 884,
+  "rev": "g4re-ca25"
+}
